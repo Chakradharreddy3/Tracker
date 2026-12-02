@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs & environment
+*.log
+npm-debug.log*
+.env*
+
+# Test & coverage artifacts
+coverage/
+playwright-report/
+test-results/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
